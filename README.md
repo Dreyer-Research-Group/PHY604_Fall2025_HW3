@@ -6,7 +6,7 @@ Programs can be written in any language (but python is recommended). In addition
 
 In order to turn in the homeworks, you will need to install git on your computer and make a github account. You can see instructions for how to do this [here](https://docs.github.com/en). Let me know if you have issues doing this.
 
-Once you have a github account, navigate to the following link: [https://classroom.github.com/a/Xj7AFhH1](https://classroom.github.com/a/Xj7AFhH1). This will allow you to link your github account to your name on the class roster (let me know if your name does not appear). Then a repo will be created for your assignment. You can clone it to you machine with a command that looks something like:
+Once you have a github account, navigate to the following link: [](). This will allow you to link your github account to your name on the class roster (let me know if your name does not appear). Then a repo will be created for your assignment. You can clone it to you machine with a command that looks something like:
 
 `git clone https://github.com/Dreyer-Research-Group/homework1-yourusername`
 
@@ -14,4 +14,4 @@ Some students have reported issues when cloning via https as in the line above. 
 
 `git clone git@github.com:Dreyer-Research-Group/homework1-yourusername.git`
 
-As you work on yout homework, you can `add` and `commit` changes. When you would like to turn in the assignment, make sure you have included all of the latest versions of your files in the latest commit and `push` to the github repo (i.e., with the command `git push`). You should be able to push changes until the deadline, which is **Oct. 1, 2025 at 23:59**, and feel free to `push` at intermediate points, either to back up your work, or if you need help with something (I am able to access your github repo).
+As you work on yout homework, you can `add` and `commit` changes. When you would like to turn in the assignment, make sure you have included all of the latest versions of your files in the latest commit and `push` to the github repo (i.e., with the command `git push`). You should be able to push changes until the deadline, which is **Oct. 22, 2025 at 23:59**, and feel free to `push` at intermediate points, either to back up your work, or if you need help with something (I am able to access your github repo).
